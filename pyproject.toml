@@ -1,0 +1,29 @@
+[project]
+name = "kafkacat"
+version = "0.1.0"
+description = "A TUI for browsing and producing Kafka messages"
+requires-python = ">=3.9"
+dependencies = [
+    "confluent-kafka>=2.3.0",
+    "textual>=0.47.0",
+    "python-json-logger>=2.0.7",
+    "toml>=0.10.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.21.0",
+    "ruff>=0.1.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.textual]
+animation_level = "none"
