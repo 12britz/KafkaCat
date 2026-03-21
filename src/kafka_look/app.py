@@ -1,4 +1,4 @@
-"""Main Kafkacat TUI Application."""
+"""Main kafka-look TUI Application."""
 
 import json
 import threading
@@ -24,7 +24,7 @@ from textual.widgets import (
 )
 
 
-class KafkacatApp(App):
+class KafkaLookApp(App):
     CSS = """
     Screen {
         background: $surface;
@@ -84,7 +84,7 @@ class KafkacatApp(App):
     }
     """
     
-    TITLE = "Kafkacat"
+    TITLE = "kafka-look"
     
     topics = reactive([])
     selected_topic = reactive("")
@@ -460,7 +460,7 @@ class KafkacatApp(App):
 
 
 def main():
-    app = KafkacatApp()
+    app = KafkaLookApp()
     app.run()
 
 

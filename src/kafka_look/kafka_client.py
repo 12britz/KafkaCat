@@ -1,4 +1,4 @@
-"""Kafka client wrapper for Kafkacat."""
+"""Kafka client wrapper for kafka-look."""
 
 import json
 import time
