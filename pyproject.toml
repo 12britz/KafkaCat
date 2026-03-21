@@ -1,5 +1,5 @@
 [project]
-name = "kafak-look"
+name = "kafka-look"
 version = "0.1.0"
 description = "A TUI for browsing and producing Kafka messages"
 requires-python = ">=3.9"

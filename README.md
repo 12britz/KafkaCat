@@ -2,7 +2,7 @@
 
 A powerful TUI for browsing and producing Kafka messages.
 
-[![PyPI version](https://badge.fury.io/py/kafak-look.svg)](https://badge.fury.io/py/kafak-look)
+[![PyPI version](https://badge.fury.io/py/kafka-look.svg)](https://badge.fury.io/py/kafka-look)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Features
@@ -18,13 +18,13 @@ A powerful TUI for browsing and producing Kafka messages.
 ### Installation
 
 ```bash
-pip install kafak-look
+pip install kafka-look
 ```
 
 ### Run
 
 ```bash
-kafak-look
+kafka-look
 ```
 
 ### Connect to Kafka
@@ -36,7 +36,7 @@ kafak-look
 
 ## Configuration
 
-Create `~/.config/kafak-look/config.toml`:
+Create `~/.config/kafka-look/config.toml`:
 
 ```toml
 [kafka]
@@ -46,7 +46,7 @@ sasl_mechanism = "PLAIN"
 sasl_username = "user"
 sasl_password = "pass"
 ssl_ca_location = "/path/to/ca.pem"
-group_id = "kafak-look"
+group_id = "kafka-look"
 auto_offset_reset = "earliest"  # earliest or latest
 ```
 
@@ -86,14 +86,14 @@ Enter text in the **Filter by key** or **Filter by value** fields to narrow down
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/kafak-look.git
-cd kafak-look
+git clone https://github.com/yourusername/kafka-look.git
+cd kafka-look
 
 # Install dependencies
 pip install -e ".[dev]"
 
 # Run
-python -m kafak-look
+python -m kafka-look
 
 # Lint
 ruff check src/
