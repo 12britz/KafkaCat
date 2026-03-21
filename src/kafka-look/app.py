@@ -397,11 +397,11 @@ class KafkacatApp(App):
             self.error = error
             super().__init__()
     
-    def on_kafkacat_app_live_message(self, event: LiveMessage) -> None:
+    def on_kafka_look_app_live_message(self, event: LiveMessage) -> None:
         self.messages.insert(0, event.message)
         self._update_messages_table()
     
-    def on_kafkacat_app_consume_error(self, event: ConsumeError) -> None:
+    def on_kafka_look_app_consume_error(self, event: ConsumeError) -> None:
         self.notify(f"Consume error: {event.error}", severity="error")
         self.is_consuming = False
     

@@ -1,4 +1,4 @@
-"""Configuration management for Kafkacat."""
+"""Configuration management for kafka-look."""
 
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -15,13 +15,13 @@ class KafkaConfig:
     sasl_username: Optional[str] = None
     sasl_password: Optional[str] = None
     ssl_ca_location: Optional[str] = None
-    group_id: str = "kafkacat"
+    group_id: str = "kafka-look"
     auto_offset_reset: str = "earliest"
 
 
 @dataclass
 class AppConfig:
-    config_file: Path = Path.home() / ".config" / "kafkacat" / "config.toml"
+    config_file: Path = Path.home() / ".config" / "kafka-look" / "config.toml"
     kafka: KafkaConfig = field(default_factory=KafkaConfig)
     theme: str = "nord"
     max_messages: int = 1000

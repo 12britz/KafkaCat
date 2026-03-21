@@ -1,8 +1,8 @@
-"""CLI entry point for Kafkacat."""
+"""CLI entry point for kafka-look."""
 
 import sys
 
-from kafkacat.app import main
+from kafka_look.app import main
 
 
 def cli():
