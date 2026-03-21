@@ -1,4 +1,4 @@
-# Kafak-look
+# Kafka-look
 
 A powerful TUI for browsing and producing Kafka messages.
 
