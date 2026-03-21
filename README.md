@@ -13,6 +13,9 @@ A powerful TUI for browsing and producing Kafka messages.
 - **Produce** - Publish JSON messages to any topic with the built-in editor
 - **Inspect** - View detailed message metadata including headers, timestamps, and offsets
 
+<img width="1274" height="958" alt="image" src="https://github.com/user-attachments/assets/9d4bd87e-80d1-4bc0-8538-4f7594cc6032" />
+
+
 ## Quickstart
 
 ### Installation
